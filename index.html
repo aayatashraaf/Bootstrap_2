@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+  <!--Figure 1: Nav and Carousel-->
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <a class="navbar-brand" href="#">carousel</a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex " role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/intro-bg.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/counters-bg.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Second slide label</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/bg.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Third slide label</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--Figure 2: Card-->
+
+  <div class="container my-5">
+    <div class="row" id="Cardgroup">
+    </div>
+  </div>
+
+  <!--Figure 3: Table-->
+
+  <div class="container">
+  <h3 class="text-center mb-4">Compare plans</h3>
+<table class="table table-dark">
+  <thead>
+    <tr>
+      <th></th>
+      <th>Free</th>
+      <th>Pro</th>
+      <th>Enterprise</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Public</th>
+      <td><i class="fa-solid fa-check "></i></td>
+      <td><i class="fa-solid fa-check "></i></td>
+      <td><i class="fa-solid fa-check "></i></td>
+    </tr>
+    <tr>
+      <th scope="row">Private</th>
+      <td></td>
+      <td><i class="fa-solid fa-check"></i></td>
+      <td><i class="fa-solid fa-check"></i></td>
+    </tr>
+    <tr>
+      <th scope="row">Permissions</th>
+      <td><i class="fa-solid fa-check"></i></td>
+      <td><i class="fa-solid fa-check"></i></td>
+      <td><i class="fa-solid fa-check"></i></td>
+    </tr>
+    <tr>
+      <th scope="row">Sharing</th>
+      <td></td>
+      <td><i class="fa-solid fa-check"></i></td>
+      <td><i class="fa-solid fa-check"></i></td>
+    </tr>
+    <tr>
+      <th scope="row">Unlimited members</th>
+      <td></td>
+      <td></td>
+      <td><i class="fa-solid fa-check"></i></td>
+    </tr>
+    <tr>
+      <th scope="row">Extra security</th>
+      <td></td>
+      <td></td>
+      <td><i class="fa-solid fa-check"></i></td>
+    </tr>
+  </tbody>
+</table>
+
+<!--Figure 4: Form-->
+
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8 bg-dark text-light p-4 rounded shadow">
+      <h3 class="mb-3">Billing address</h3>
+
+      <form>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="firstName" class="form-label">First name</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="firstName" required>
+          </div>
+          <div class="col-md-6">
+            <label for="lastName" class="form-label">Last name</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="lastName" required>
+          </div>
+
+          <div class="col-md-6">
+            <label for="username" class="form-label">Username</label>
+            <div class="input-group">
+              <span class="input-group-text bg-dark text-secondary border-secondary">@</span>
+              <input type="text" class="form-control bg-dark text-light border-secondary" id="username" required>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="email" class="form-label">Email (Optional)</label>
+            <input type="email" class="form-control bg-dark text-light border-secondary" id="email" placeholder="you@example.com">
+          </div>
+
+          <div class="col-12">
+            <label for="address1" class="form-label">Address</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="address1" placeholder="1234 Main St" required>
+          </div>
+
+          <div class="col-12">
+            <label for="address2" class="form-label">Address 2 (Optional)</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="address2" placeholder="Apartment or suite">
+          </div>
+
+          <div class="col-md-5">
+            <label for="country" class="form-label">Country</label>
+            <select class="form-select bg-dark text-light border-secondary" id="country" required>
+              <option value="">Choose…</option>
+              <option>Egypt</option>
+              <option>Saudi Arabia</option>
+              <option>UAE</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label for="state" class="form-label">State</label>
+            <select class="form-select bg-dark text-light border-secondary" id="state" required>
+              <option value="">Choose…</option>
+              <option>Alexandria</option>
+              <option>Cairo</option>
+              <option>Giza</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label for="zip" class="form-label">Zip</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="zip" required>
+          </div>
+        </div>
+
+        <hr class="my-4 border-secondary">
+
+        <div class="form-check">
+          <input class="form-check-input bg-dark border-secondary" type="checkbox" id="sameAddress">
+          <label class="form-check-label" for="sameAddress">Shipping address is the same as my billing address</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input bg-dark border-secondary" type="checkbox" id="saveInfo">
+          <label class="form-check-label" for="saveInfo">Save this information for next time</label>
+        </div>
+
+        <hr class="my-4 border-secondary">
+
+        <h4 class="mb-3">Payment</h4>
+        <div class="my-2">
+          <div class="form-check">
+            <input id="credit" name="paymentMethod" type="radio" class="form-check-input" checked required>
+            <label class="form-check-label" for="credit">Credit card</label>
+          </div>
+          <div class="form-check">
+            <input id="debit" name="paymentMethod" type="radio" class="form-check-input" required>
+            <label class="form-check-label" for="debit">Debit card</label>
+          </div>
+          <div class="form-check">
+            <input id="paypal" name="paymentMethod" type="radio" class="form-check-input" required>
+            <label class="form-check-label" for="paypal">PayPal</label>
+          </div>
+        </div>
+
+        <div class="row g-3 mt-1">
+          <div class="col-md-6">
+            <label for="cardName" class="form-label">Name on card</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="cardName" required>
+            <small class="text-secondary">Full name as displayed on card</small>
+          </div>
+          <div class="col-md-6">
+            <label for="cardNumber" class="form-label">Credit card number</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="cardNumber" required>
+          </div>
+          <div class="col-md-3">
+            <label for="expDate" class="form-label">Expiration</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="expDate" placeholder="MM/YY" required>
+          </div>
+          <div class="col-md-3">
+            <label for="cvv" class="form-label">CVV</label>
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="cvv" required>
+          </div>
+        </div>
+
+        <hr class="my-4 border-secondary">
+
+        <button class="btn btn-primary w-100 py-2" type="submit">Continue to checkout</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
